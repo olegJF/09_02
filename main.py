@@ -1,4 +1,4 @@
 print('Ok1')
-print('Ok')
-print('Ok')
+print('Ok2')
+print('Ok3')
 print('Ok1')
